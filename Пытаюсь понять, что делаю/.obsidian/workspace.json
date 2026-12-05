@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Attachments/Без названия.md",
+                "file": "Readme.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Без названия"
+              "title": "Readme"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Attachments/Без названия.md",
+                "file": "Readme.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Attachments/Без названия.md",
+                "file": "Readme.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Attachments/Без названия.md",
+                "file": "Readme.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -184,12 +184,14 @@
       "daily-notes:Сегодняшняя заметка": false,
       "templates:Вставить шаблон": false,
       "command-palette:Открыть палитру команд": false,
-      "bases:Создать новую базу": false
+      "bases:Создать новую базу": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "1d0d87e697337d22",
   "lastOpenFiles": [
-    "Readme.md.md",
+    "_Attachments/Без названия.md",
+    "Readme.md",
     "05_Output/Тезисы для студенческой конференции.md",
     "Добро пожаловать.md",
     "Методика_работы_с_лексикой_сказок.md",
@@ -199,7 +201,6 @@
     "02_Notes/Тезис о выборе сказок для китайской аудитории.md",
     "02_Notes/Методика работы с лексикой сказок.md",
     "02_Notes/Тезис_о_культурных_различиях_в_восприятии_сказок.md",
-    "_Attachments/Без названия.md",
     "_Templates/Шаблон конспекта статьи.md",
     "04_Drafts/Черновик введения (не готово, в работе).md",
     "03_Projects/План исследования.md",
